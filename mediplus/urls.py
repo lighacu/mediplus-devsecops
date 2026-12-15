@@ -23,6 +23,7 @@ from django.conf import settings
 
 from .import views
 urlpatterns = [
+    path('', views.index, name='index'),
     path('admin/', admin.site.urls),
     path('', include('admin_app.urls')),
     path('', include('user_app.urls')),

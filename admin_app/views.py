@@ -10,6 +10,13 @@ def userview(request):
 
 
 
+
+def userdelete(request, id):
+    data = user_details.objects.get(pk=id)
+    data.delete()
+    return redirect(userview)
+
+
 def userupdate(request,id):
     data=user_details.objects.get(pk=id)
     return render(request,'userupdate.html',{'result':data})
