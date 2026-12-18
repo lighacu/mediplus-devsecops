@@ -37,7 +37,7 @@ pipeline {
 
         stage('Django Check') {
             steps {
-                sh 'python3 manage.py check'
+                sh 'venv/bin/python manage.py check'
             }
         }
     }
